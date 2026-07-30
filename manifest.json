@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Visual AI Browser Monitor",
+  "version": "1.0.0",
+  "description": "Monitors active browser visual state and sends telemetry to a target database.",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "offscreen",
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    ""
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
